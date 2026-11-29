@@ -3,13 +3,13 @@
   "steamName": "mail2003",
   "avatar": "https://avatars.steamstatic.com/dc1963d8e420991203695b18008eb3132a6a0fa7_full.jpg",
   "playtime": {
-    "totalMinutes": 62529,
-    "lastTwoWeeksMinutes": 1751,
-    "checkedAt": "2026-11-28T23:44:25.874Z",
+    "totalMinutes": 62817,
+    "lastTwoWeeksMinutes": 1807,
+    "checkedAt": "2026-11-29T07:38:30.703Z",
     "source": "Steam"
   },
-  "lastSync": "2026-11-28T23:44:26.925Z",
-  "lastAttempt": "2026-11-28T23:44:26.925Z",
+  "lastSync": "2026-11-29T07:38:31.725Z",
+  "lastAttempt": "2026-11-29T07:38:31.725Z",
   "syncStatus": "ok",
   "syncReason": null,
   "state": {
@@ -666,7 +666,8 @@
           "unlockedAt": "2026-06-26T21:49:12.000Z"
         },
         "adept_rebecca": {
-          "unlocked": false
+          "unlocked": true,
+          "unlockedAt": "2026-11-29T01:46:27.000Z"
         },
         "adept_renato": {
           "unlocked": false
