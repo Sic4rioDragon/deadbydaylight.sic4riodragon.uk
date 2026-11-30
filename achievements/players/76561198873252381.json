@@ -3,13 +3,13 @@
   "steamName": "mail2003",
   "avatar": "https://avatars.steamstatic.com/dc1963d8e420991203695b18008eb3132a6a0fa7_full.jpg",
   "playtime": {
-    "totalMinutes": 62851,
-    "lastTwoWeeksMinutes": 1744,
-    "checkedAt": "2026-11-30T00:24:53.214Z",
+    "totalMinutes": 62901,
+    "lastTwoWeeksMinutes": 1590,
+    "checkedAt": "2026-11-30T13:54:57.802Z",
     "source": "Steam"
   },
-  "lastSync": "2026-11-30T00:24:53.681Z",
-  "lastAttempt": "2026-11-30T00:24:53.681Z",
+  "lastSync": "2026-11-30T13:54:59.011Z",
+  "lastAttempt": "2026-11-30T13:54:59.011Z",
   "syncStatus": "ok",
   "syncReason": null,
   "state": {
@@ -365,7 +365,8 @@
           "unlockedAt": "2026-08-27T07:07:59.000Z"
         },
         "steam_new_achievement_334_11": {
-          "unlocked": false
+          "unlocked": true,
+          "unlockedAt": "2026-11-30T05:29:38.000Z"
         }
       },
       "extra": {
