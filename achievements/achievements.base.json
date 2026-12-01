@@ -2505,7 +2505,7 @@
     "achievement_id": "blood_on_your_face",
     "title": "Blood on your face",
     "description": "In a public match, kill 4 survivors in a single match.",
-    "category": "general",
+    "category": "killer",
     "section": "general",
     "id": null,
     "steam_api_name": "ACH_KILL_4_CAMPERS_IAM"
