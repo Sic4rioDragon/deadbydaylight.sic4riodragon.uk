@@ -4,12 +4,12 @@
   "avatar": "https://avatars.steamstatic.com/dc1963d8e420991203695b18008eb3132a6a0fa7_full.jpg",
   "playtime": {
     "totalMinutes": 62901,
-    "lastTwoWeeksMinutes": 1478,
-    "checkedAt": "2026-12-01T05:52:11.635Z",
+    "lastTwoWeeksMinutes": 1237,
+    "checkedAt": "2026-12-01T20:10:53.574Z",
     "source": "Steam"
   },
-  "lastSync": "2026-12-01T05:52:12.371Z",
-  "lastAttempt": "2026-12-01T05:52:12.371Z",
+  "lastSync": "2026-12-01T20:10:54.290Z",
+  "lastAttempt": "2026-12-01T20:10:54.290Z",
   "syncStatus": "ok",
   "syncReason": null,
   "state": {
@@ -355,6 +355,10 @@
         "what_lurks_beneath": {
           "unlocked": true,
           "unlockedAt": "2026-01-06T06:19:44.000Z"
+        },
+        "blood_on_your_face": {
+          "unlocked": true,
+          "unlockedAt": "2025-10-07T00:52:31.000Z"
         },
         "steam_new_achievement_312_28": {
           "unlocked": true,
@@ -1177,10 +1181,6 @@
         "blood_in_your_mouth": {
           "unlocked": true,
           "unlockedAt": "2025-07-15T00:06:03.000Z"
-        },
-        "blood_on_your_face": {
-          "unlocked": true,
-          "unlockedAt": "2025-10-07T00:52:31.000Z"
         },
         "bloody_millionaire": {
           "unlocked": true,

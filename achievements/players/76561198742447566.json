@@ -3,13 +3,13 @@
   "steamName": "Sic4rioDragon",
   "avatar": "https://avatars.steamstatic.com/6ae1e208db8cd4b195d7c517ad8da0f360ff3ca4_full.jpg",
   "playtime": {
-    "totalMinutes": 73922,
-    "lastTwoWeeksMinutes": 2010,
-    "checkedAt": "2026-12-01T05:52:09.486Z",
+    "totalMinutes": 74105,
+    "lastTwoWeeksMinutes": 2193,
+    "checkedAt": "2026-12-01T20:10:50.827Z",
     "source": "Steam"
   },
-  "lastSync": "2026-12-01T05:52:09.884Z",
-  "lastAttempt": "2026-12-01T05:52:09.884Z",
+  "lastSync": "2026-12-01T20:10:51.464Z",
+  "lastAttempt": "2026-12-01T20:10:51.464Z",
   "syncStatus": "ok",
   "syncReason": null,
   "state": {
@@ -382,6 +382,10 @@
         "what_lurks_beneath": {
           "unlocked": true,
           "unlockedAt": "2026-02-05T05:56:21.000Z"
+        },
+        "blood_on_your_face": {
+          "unlocked": true,
+          "unlockedAt": "2026-03-14T17:39:39.000Z"
         },
         "steam_new_achievement_312_28": {
           "unlocked": true,
@@ -1283,10 +1287,6 @@
         "blood_in_your_mouth": {
           "unlocked": true,
           "unlockedAt": "2026-02-01T06:56:50.000Z"
-        },
-        "blood_on_your_face": {
-          "unlocked": true,
-          "unlockedAt": "2026-03-14T17:39:39.000Z"
         },
         "bloody_millionaire": {
           "unlocked": true,
