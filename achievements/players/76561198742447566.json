@@ -3,13 +3,13 @@
   "steamName": "Sic4rioDragon",
   "avatar": "https://avatars.steamstatic.com/6ae1e208db8cd4b195d7c517ad8da0f360ff3ca4_full.jpg",
   "playtime": {
-    "totalMinutes": 74225,
-    "lastTwoWeeksMinutes": 2313,
-    "checkedAt": "2026-12-01T22:31:27.814Z",
+    "totalMinutes": 74280,
+    "lastTwoWeeksMinutes": 2369,
+    "checkedAt": "2026-12-02T02:53:50.036Z",
     "source": "Steam"
   },
-  "lastSync": "2026-12-01T22:31:28.562Z",
-  "lastAttempt": "2026-12-01T22:31:28.562Z",
+  "lastSync": "2026-12-02T02:53:50.567Z",
+  "lastAttempt": "2026-12-02T02:53:50.567Z",
   "syncStatus": "ok",
   "syncReason": null,
   "state": {
