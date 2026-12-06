@@ -3,13 +3,13 @@
   "steamName": "mail2003",
   "avatar": "https://avatars.steamstatic.com/dc1963d8e420991203695b18008eb3132a6a0fa7_full.jpg",
   "playtime": {
-    "totalMinutes": 63141,
-    "lastTwoWeeksMinutes": 1055,
-    "checkedAt": "2026-12-06T00:12:24.133Z",
+    "totalMinutes": 63179,
+    "lastTwoWeeksMinutes": 1039,
+    "checkedAt": "2026-12-06T07:45:01.299Z",
     "source": "Steam"
   },
-  "lastSync": "2026-12-06T00:12:24.693Z",
-  "lastAttempt": "2026-12-06T00:12:24.693Z",
+  "lastSync": "2026-12-06T07:45:02.391Z",
+  "lastAttempt": "2026-12-06T07:45:02.391Z",
   "syncStatus": "ok",
   "syncReason": null,
   "state": {
