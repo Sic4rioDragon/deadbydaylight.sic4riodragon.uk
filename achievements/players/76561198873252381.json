@@ -3,13 +3,13 @@
   "steamName": "mail2003",
   "avatar": "https://avatars.steamstatic.com/dc1963d8e420991203695b18008eb3132a6a0fa7_full.jpg",
   "playtime": {
-    "totalMinutes": 63551,
-    "lastTwoWeeksMinutes": 644,
-    "checkedAt": "2026-12-16T17:22:14.537Z",
+    "totalMinutes": 63639,
+    "lastTwoWeeksMinutes": 732,
+    "checkedAt": "2026-12-17T00:16:29.722Z",
     "source": "Steam"
   },
-  "lastSync": "2026-12-16T17:22:15.405Z",
-  "lastAttempt": "2026-12-16T17:22:15.405Z",
+  "lastSync": "2026-12-17T00:16:30.344Z",
+  "lastAttempt": "2026-12-17T00:16:30.344Z",
   "syncStatus": "ok",
   "syncReason": null,
   "state": {
@@ -708,7 +708,8 @@
           "unlocked": false
         },
         "adept_vittorio": {
-          "unlocked": false
+          "unlocked": true,
+          "unlockedAt": "2026-12-16T20:56:46.000Z"
         },
         "adept_yoichi": {
           "unlocked": false
