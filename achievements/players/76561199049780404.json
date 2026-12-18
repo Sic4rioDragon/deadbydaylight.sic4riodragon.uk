@@ -4,12 +4,12 @@
   "avatar": "https://avatars.steamstatic.com/7ec1c292cd92d95b6fc635ea77cbcdc808722b85_full.jpg",
   "playtime": {
     "totalMinutes": 101668,
-    "lastTwoWeeksMinutes": 2248,
-    "checkedAt": "2026-12-17T19:46:54.599Z",
+    "lastTwoWeeksMinutes": 2155,
+    "checkedAt": "2026-12-18T00:43:51.582Z",
     "source": "Steam"
   },
-  "lastSync": "2026-12-17T19:46:55.863Z",
-  "lastAttempt": "2026-12-17T19:46:55.863Z",
+  "lastSync": "2026-12-18T00:43:52.382Z",
+  "lastAttempt": "2026-12-18T00:43:52.382Z",
   "syncStatus": "ok",
   "syncReason": null,
   "state": {
@@ -160,7 +160,7 @@
           "progress": 1,
           "goal": 5,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "a_bite_for_the_entity": {
           "unlocked": true,
@@ -175,7 +175,7 @@
           "progress": 558,
           "goal": 1000,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "apt_killer": {
           "unlocked": true,
@@ -190,7 +190,7 @@
           "progress": 30,
           "goal": 50,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "blood_on_your_hands": {
           "unlocked": true,
@@ -210,17 +210,17 @@
         },
         "deadly_obsession": {
           "unlocked": false,
-          "progress": 188,
+          "progress": 191,
           "goal": 300,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "deadly_plunge": {
           "unlocked": false,
-          "progress": 938,
+          "progress": 949,
           "goal": 1000,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "death_flight": {
           "unlocked": true,
@@ -235,7 +235,7 @@
           "progress": 11,
           "goal": 15,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "denied": {
           "unlocked": true,
@@ -250,7 +250,7 @@
           "progress": 27,
           "goal": 50,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "end_of_days": {
           "unlocked": true,
@@ -304,7 +304,7 @@
           "progress": 56,
           "goal": 85,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "lost_all_hope": {
           "unlocked": true,
@@ -315,7 +315,7 @@
           "progress": 56,
           "goal": 65,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "master_manipulator": {
           "unlocked": true,
@@ -370,7 +370,7 @@
           "progress": 9,
           "goal": 10,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "serial_killer": {
           "unlocked": true,
@@ -426,7 +426,7 @@
           "progress": 0,
           "goal": 25,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "binding_teeth": {
           "unlocked": false
@@ -436,28 +436,28 @@
           "progress": 0,
           "goal": 65,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "bloodbath": {
           "unlocked": false,
           "progress": 6,
           "goal": 75,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "bound_and_downed": {
           "unlocked": false,
           "progress": 6,
           "goal": 30,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "bump_in_the_night": {
           "unlocked": false,
           "progress": 0,
           "goal": 50,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "butcherin": {
           "unlocked": false
@@ -467,42 +467,42 @@
           "progress": 0,
           "goal": 50,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "cleansed_in_agony": {
           "unlocked": false,
           "progress": 13,
           "goal": 30,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "collision_course": {
           "unlocked": false,
           "progress": 0,
           "goal": 10,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "conniption": {
           "unlocked": false,
           "progress": 14,
           "goal": 30,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "cripple_them_all": {
           "unlocked": false,
           "progress": 12,
           "goal": 100,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "cruelty_loves_company": {
           "unlocked": false,
           "progress": 0,
           "goal": 50,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "deranged_pursuit": {
           "unlocked": true,
@@ -513,7 +513,7 @@
           "progress": 0,
           "goal": 200,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "even_punishment": {
           "unlocked": false
@@ -526,21 +526,21 @@
           "progress": 0,
           "goal": 125,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "in_the_void_she_walks": {
           "unlocked": false,
           "progress": 2,
           "goal": 500,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "jump_scared": {
           "unlocked": false,
           "progress": 0,
           "goal": 15,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "jump_scares": {
           "unlocked": true,
@@ -555,21 +555,21 @@
           "progress": 31,
           "goal": 50,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "prey_upon": {
           "unlocked": false,
           "progress": 0,
           "goal": 20,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "remember_who_i_am": {
           "unlocked": false,
           "progress": 0,
           "goal": 30,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "rightful_owner": {
           "unlocked": false
@@ -579,91 +579,91 @@
           "progress": 404,
           "goal": 500,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "skilled_huntress": {
           "unlocked": false,
           "progress": 0,
           "goal": 20,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "slip_into_the_stream": {
           "unlocked": false,
           "progress": 0,
           "goal": 30,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "smoked": {
           "unlocked": false,
           "progress": 13,
           "goal": 100,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "speed_kills": {
           "unlocked": false,
           "progress": 9,
           "goal": 30,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "swirling_death": {
           "unlocked": false,
           "progress": 489,
           "goal": 1000,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "symphony_of_fire": {
           "unlocked": false,
           "progress": 0,
           "goal": 20,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "tag_team": {
           "unlocked": false,
           "progress": 8,
           "goal": 10,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "terminal_illness": {
           "unlocked": false,
           "progress": 13,
           "goal": 50,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "terror_of_lv_426": {
           "unlocked": false,
           "progress": 0,
           "goal": 30,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "the_grind": {
           "unlocked": false,
           "progress": 22,
           "goal": 100,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "thrill_of_the_chase": {
           "unlocked": false,
           "progress": 0,
           "goal": 10,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "torn_asunder": {
           "unlocked": false,
           "progress": 0,
           "goal": 50,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "totally_vulnerable": {
           "unlocked": true,
@@ -674,7 +674,7 @@
           "progress": 24,
           "goal": 300,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "viral_video": {
           "unlocked": true,
@@ -685,21 +685,21 @@
           "progress": 0,
           "goal": 20,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "steam_new_achievement_312_27": {
           "unlocked": false,
           "progress": 0,
           "goal": 13,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "steam_new_achievement_334_2": {
           "unlocked": false,
           "progress": 0,
           "goal": 15,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "steam_new_achievement_334_5": {
           "unlocked": false
@@ -709,7 +709,7 @@
           "progress": 0,
           "goal": 12,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         }
       }
     },
@@ -980,7 +980,7 @@
           "progress": 8,
           "goal": 20,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "outrun_the_overlap": {
           "unlocked": true,
@@ -1085,14 +1085,14 @@
           "progress": 0,
           "goal": 8,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "skilled_generalist": {
           "unlocked": false,
           "progress": 0,
           "goal": 8,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "expert_survivor": {
           "unlocked": true,
@@ -1134,7 +1134,7 @@
           "progress": 7,
           "goal": 35,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "honor_the_bloodline": {
           "unlocked": true,
@@ -1220,7 +1220,7 @@
           "progress": 49,
           "goal": 50,
           "progressSource": "NightLight",
-          "progressUpdatedAt": "2026-12-17T19:46:55.863Z"
+          "progressUpdatedAt": "2026-12-18T00:43:52.382Z"
         },
         "one_more_step": {
           "unlocked": true,
