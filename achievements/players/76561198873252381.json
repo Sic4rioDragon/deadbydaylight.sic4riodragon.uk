@@ -4,12 +4,12 @@
   "avatar": "https://avatars.steamstatic.com/dc1963d8e420991203695b18008eb3132a6a0fa7_full.jpg",
   "playtime": {
     "totalMinutes": 63850,
-    "lastTwoWeeksMinutes": 555,
-    "checkedAt": "2026-12-24T18:52:50.373Z",
+    "lastTwoWeeksMinutes": 500,
+    "checkedAt": "2026-12-25T01:25:18.344Z",
     "source": "Steam"
   },
-  "lastSync": "2026-12-24T18:52:51.007Z",
-  "lastAttempt": "2026-12-24T18:52:51.007Z",
+  "lastSync": "2026-12-25T01:25:18.887Z",
+  "lastAttempt": "2026-12-25T01:25:18.887Z",
   "syncStatus": "ok",
   "syncReason": null,
   "state": {
