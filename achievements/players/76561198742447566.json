@@ -5,11 +5,11 @@
   "playtime": {
     "totalMinutes": 74629,
     "lastTwoWeeksMinutes": 1,
-    "checkedAt": "2026-12-31T17:18:11.769Z",
+    "checkedAt": "2026-12-31T23:41:37.526Z",
     "source": "Steam"
   },
-  "lastSync": "2026-12-31T17:18:11.971Z",
-  "lastAttempt": "2026-12-31T17:18:11.971Z",
+  "lastSync": "2026-12-31T23:41:38.012Z",
+  "lastAttempt": "2026-12-31T23:41:38.012Z",
   "syncStatus": "ok",
   "syncReason": null,
   "state": {
